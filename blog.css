@@ -1,0 +1,24 @@
+html{
+    font-size: 1Opx;
+}
+body{
+    background-color: #020816;
+}
+button{
+    background-color:  #0091BD ;
+}
+button{
+    position: relative;
+    left: 30rem;
+    top: 5rem;
+}
+h5{
+    position: relative;
+    bottom: 4rem;
+}
+form{
+    position: relative;
+    left: 20rem;
+    bottom: 2rem;
+    background-color: white;
+}

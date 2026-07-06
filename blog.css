@@ -3,6 +3,7 @@ html{
 }
 body{
     background-color: #020816;
+    overflow-x: hidden;
 }
 button{
     background-color:  #0091BD ;
@@ -21,4 +22,65 @@ form{
     left: 20rem;
     bottom: 2rem;
     background-color: white;
+}
+header ul{
+    position: relative;
+    left: 8.5rem;
+    align-items: center;
+}
+
+.juice ul{
+    color: #aeaebb;
+}
+
+
+.call-me{
+    background-color: #0091BD;
+}
+
+@media (max-width: 640px) {
+    ul{
+        display: none;
+        visibility: hidden;
+    }
+    .header div{
+        display: flex;
+        justify-content: space-between;
+        visibility: visible;
+    }
+    button{
+        display: flex;
+        
+    }
+    .terrified{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .terifier{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .theme{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .theme h1{
+        font-weight: 600;
+        font-size: 3rem;
+        width: 80%;
+    }
+    .lungs{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .lungs ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
 }
